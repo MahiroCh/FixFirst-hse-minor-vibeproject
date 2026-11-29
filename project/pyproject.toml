@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "whatfix"
+# Обязательное поле метаданных pip; в продукте и интерфейсе не используется.
+version = "0"
+description = "FixFirst: локальный помощник приоритизации исправления уязвимостей (учебный проект)"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    "streamlit>=1.40,<2",
+    "pandas>=2.2",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+whatfix = "whatfix.cli:main"
+
+[tool.setuptools]
+# Код пакета — в src/, учебный набор — в data/demo/ (устанавливается как whatfix.demo).
+packages = ["whatfix", "whatfix.demo"]
+package-dir = { whatfix = "src", "whatfix.demo" = "data/demo" }
+
+[tool.setuptools.package-data]
+"whatfix.demo" = ["*.csv", "*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

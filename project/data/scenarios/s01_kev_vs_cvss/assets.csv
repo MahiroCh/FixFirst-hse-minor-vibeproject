@@ -1,0 +1,3 @@
+asset_id,asset_name,criticality,internet_exposed,owner
+a-int,Внутренний сервер учёта,normal,false,Администратор
+a-ext,Публичный портал,high,true,Веб-администратор

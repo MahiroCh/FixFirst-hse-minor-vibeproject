@@ -1,0 +1,4 @@
+# Зависимости для Streamlit Community Cloud: локальный пакет whatfix
+# (тянет streamlit и pandas из project/pyproject.toml).
+# Точка входа приложения в настройках деплоя: project/src/app.py
+./project

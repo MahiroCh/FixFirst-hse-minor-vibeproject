@@ -1,0 +1,46 @@
+scenario,reference,calc_date,asset_id,cve_id,component,rule,priority,due,overdue,kev_for_policy,needs_clarification,rank,warning_contains,comment
+s01_kev_vs_cvss,reference.json,2026-11-20,a-ext,CVE-2077-1003,cache 3.1,R0,P0,2026-11-11,true,true,false,1,,KEV на внешней системе при CVSS 4.0
+s01_kev_vs_cvss,reference.json,2026-11-20,a-int,CVE-2077-1001,ledger 1.0,R1,P1,2026-11-22,false,true,false,2,,KEV с умеренным CVSS на внутренней обычной системе
+s01_kev_vs_cvss,reference.json,2026-11-20,a-ext,CVE-2077-1002,portal 2.0,R5,P2,2026-12-15,false,false,false,3,,CVSS 9.8 без KEV ниже обоих KEV
+s02_same_cve_two_systems,reference.json,2026-11-20,s-ext,CVE-2077-2001,lib 1.0,R3,P1,2026-11-25,false,false,false,1,,внешняя критическая система
+s02_same_cve_two_systems,reference.json,2026-11-20,s-ext,CVE-2077-2001,lib-extra 1.0,R3,P1,2026-11-25,false,false,false,2,,другой компонент той же системы — отдельная находка
+s02_same_cve_two_systems,reference.json,2026-11-20,s-int,CVE-2077-2001,lib 1.0,R5,P2,2026-12-18,false,false,false,3,,та же CVE на внутренней обычной системе
+s03_boundaries,reference.json,2026-11-20,b-int-normal,CVE-2077-3001,comp-3001,R6,P3,2027-01-30,false,false,false,,,CVSS 0 и EPSS 0 допустимы
+s03_boundaries,reference.json,2026-11-20,b-int-normal,CVE-2077-3002,comp-3002,R5,P2,2026-12-01,false,false,false,,,CVSS ровно 7.0
+s03_boundaries,reference.json,2026-11-20,b-int-normal,CVE-2077-3003,comp-3003,R6,P3,2027-01-30,false,false,false,,,CVSS 6.9 и EPSS 0.0099 ниже порогов
+s03_boundaries,reference.json,2026-11-20,b-int-normal,CVE-2077-3004,comp-3004,R5,P2,2026-12-01,false,false,false,,,EPSS ровно 0.01
+s03_boundaries,reference.json,2026-11-20,b-ext-normal,CVE-2077-3005,comp-3005,R3,P1,2026-11-08,true,false,false,,,EPSS ровно 0.10 на внешней системе
+s03_boundaries,reference.json,2026-11-20,b-ext-normal,CVE-2077-3006,comp-3006,R5,P2,2026-12-01,false,false,false,,,EPSS 0.0999 ниже 0.10
+s03_boundaries,reference.json,2026-11-20,b-int-crit,CVE-2077-3007,comp-3007,R4,P1,2026-11-08,true,false,false,,,CVSS ровно 9.0 на критической
+s03_boundaries,reference.json,2026-11-20,b-int-crit,CVE-2077-3008,comp-3008,R5,P2,2026-12-01,false,false,false,,,CVSS 8.9 на критической
+s03_boundaries,reference.json,2026-11-20,b-int-normal,CVE-2077-3009,comp-3009,R5,P2,2026-12-01,false,false,false,,,CVSS 10 и EPSS 1 на внутренней обычной
+s03_boundaries,reference.json,2026-11-20,b-int-normal,CVE-2077-3010,comp-3010,R5,P2,2026-12-01,false,false,true,,CVSS,нет CVSS → допущение 10
+s03_boundaries,reference.json,2026-11-20,b-int-crit,CVE-2077-3011,comp-3011,R4,P1,2026-11-08,true,false,true,,CVSS,нет CVSS на критической → R4
+s03_boundaries,reference.json,2026-11-20,b-ext-normal,CVE-2077-3012,comp-3012,R3,P1,2026-11-08,true,false,true,,EPSS,нет EPSS → допущение 0.10 на внешней
+s03_boundaries,reference.json,2026-11-20,b-int-normal,CVE-2077-3013,comp-3013,R5,P2,2026-12-01,false,false,true,,EPSS,нет EPSS на внутренней → R5
+s03_boundaries,reference.json,2026-11-20,b-unk-crit,CVE-2077-3014,comp-3014,R6U,P2,2026-12-01,false,false,true,,важность системы,неполные сигналы не дают P3
+s03_boundaries,reference.json,2026-11-20,b-unk-exp,CVE-2077-3015,comp-3015,R6U,P2,2026-12-01,false,false,true,,доступность из интернета,неполные сигналы не дают P3
+s03_boundaries,reference.json,2026-11-20,b-unk-exp,CVE-2077-3016,comp-3016,R3,P1,2026-11-08,true,false,true,,доступность из интернета,неизвестная экспозиция считается внешней
+s04_kev_snapshot,reference_complete.json,2026-11-20,k-int,CVE-2077-4004,comp,R1,P1,2026-11-22,false,true,false,1,,
+s04_kev_snapshot,reference_complete.json,2026-11-20,k-int,CVE-2077-4002,comp,R2,P1,2026-11-22,false,unknown,true,2,KEV,статус unknown в записи
+s04_kev_snapshot,reference_complete.json,2026-11-20,k-int,CVE-2077-4001,comp,R5,P2,2026-12-15,false,false,true,3,EPSS,нет записи в полном свежем снимке → не включена
+s04_kev_snapshot,reference_complete.json,2026-11-20,k-int,CVE-2077-4003,comp,R6,P3,2027-02-13,false,false,false,4,,
+s04_kev_snapshot,reference_incomplete.json,2026-11-20,k-int,CVE-2077-4004,comp,R1,P1,2026-11-22,false,true,false,1,,
+s04_kev_snapshot,reference_incomplete.json,2026-11-20,k-int,CVE-2077-4001,comp,R2,P1,2026-11-22,false,unknown,true,2,KEV,нет записи в неполном снимке → неизвестно
+s04_kev_snapshot,reference_incomplete.json,2026-11-20,k-int,CVE-2077-4002,comp,R2,P1,2026-11-22,false,unknown,true,3,KEV,
+s04_kev_snapshot,reference_incomplete.json,2026-11-20,k-int,CVE-2077-4003,comp,R6,P3,2027-02-13,false,false,false,4,,запись false сохраняет силу
+s05_stale_reference,reference.json,2026-11-05,t-int,CVE-2077-5001,comp,R1,P1,2026-11-08,false,true,false,,,свежий справочник
+s05_stale_reference,reference.json,2026-11-05,t-int,CVE-2077-5002,comp,R6,P3,2027-01-30,false,false,false,,,
+s05_stale_reference,reference.json,2026-11-05,t-int,CVE-2077-5003,comp,R5,P2,2026-12-01,false,false,true,,EPSS,
+s05_stale_reference,reference.json,2026-11-05,t-int,CVE-2077-5004,comp,R2,P1,2026-11-08,false,unknown,true,,из будущего,KEV добавлен позже даты расчёта
+s05_stale_reference,reference.json,2026-11-20,t-int,CVE-2077-5001,comp,R1,P1,2026-11-08,true,true,true,,положительный статус сохраняется,устаревший положительный KEV не понижается; устаревший EPSS → нет данных
+s05_stale_reference,reference.json,2026-11-20,t-int,CVE-2077-5002,comp,R2,P1,2026-11-08,true,unknown,true,,Устаревший отрицательный статус KEV,устаревший отрицательный KEV → неизвестно
+s05_stale_reference,reference.json,2026-11-20,t-int,CVE-2077-5003,comp,R2,P1,2026-11-08,true,unknown,true,,,отсутствие в устаревшем снимке → неизвестно
+s05_stale_reference,reference.json,2026-11-20,t-int,CVE-2077-5004,comp,R1,P1,2026-11-08,true,true,true,,Устаревший EPSS,на поздней дате запись KEV уже доступна; EPSS устарел
+s08_deadlines_deferral,reference.json,2026-11-20,d-ext,CVE-2077-8001,c1,R0,P0,2026-11-20,false,true,false,,,дата расчёта ровно в срок — не просрочено
+s08_deadlines_deferral,reference.json,2026-11-20,d-ext,CVE-2077-8002,c2,R0,P0,2026-11-19,true,true,false,,,
+s08_deadlines_deferral,reference.json,2026-11-20,d-ext,CVE-2077-8003,c3,R3,P1,2026-11-20,false,false,false,,,
+s08_deadlines_deferral,reference.json,2026-11-20,d-ext,CVE-2077-8004,c4,R6,P3,2026-11-20,false,false,false,,,90 дней ровно в срок
+s08_deadlines_deferral,reference.json,2026-11-21,d-ext,CVE-2077-8001,c1,R0,P0,2026-11-20,true,true,false,,,на следующий день — просрочено
+s08_deadlines_deferral,reference.json,2026-11-21,d-ext,CVE-2077-8003,c3,R3,P1,2026-11-20,true,false,false,,,
+s08_deadlines_deferral,reference.json,2026-11-21,d-ext,CVE-2077-8004,c4,R6,P3,2026-11-20,true,false,false,,,

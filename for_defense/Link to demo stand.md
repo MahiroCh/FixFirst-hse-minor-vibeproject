@@ -1,0 +1,1 @@
+https://fixfirst-hse-minor-vibeproject.streamlit.app

@@ -1,0 +1,5 @@
+asset_id,cve_id,component,cvss_score,cvss_version,first_seen,finding_id
+d-ext,CVE-2077-8001,c1,3.0,3.1,2026-11-19,
+d-ext,CVE-2077-8002,c2,3.0,3.1,2026-11-18,
+d-ext,CVE-2077-8003,c3,3.0,3.1,2026-11-13,
+d-ext,CVE-2077-8004,c4,3.0,3.1,2026-08-22,

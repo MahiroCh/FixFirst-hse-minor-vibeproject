@@ -1,0 +1,9 @@
+asset_id,asset_name,criticality,internet_exposed,owner
+web-01,Сайт компании,high,true,Администратор веб-сервисов
+vpn-01,VPN-шлюз,critical,true,Сетевой администратор
+acc-01,Бухгалтерская система,critical,false,Администратор 1-й линии
+mail-01,Почтовый сервер,high,true,Администратор 1-й линии
+wiki-01,Внутренняя wiki,normal,false,
+files-01,Файловый сервер,high,false,Администратор 1-й линии
+crm-01,CRM для отдела продаж,unknown,unknown,Администратор веб-сервисов
+test-01,Тестовый стенд,normal,false,Разработчик-подрядчик

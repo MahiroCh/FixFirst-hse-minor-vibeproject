@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "schema_version": "1",
+    "dataset_kind": "synthetic",
+    "retrieved_at": "2026-11-18T06:00:00Z",
+    "as_of_date": "2026-11-18",
+    "source_urls": [],
+    "kev_catalog_complete": true,
+    "status_provenance": "synthetic_assigned",
+    "note": "Учебный набор. Обозначения CVE-2077-* вымышлены и не являются реальными назначенными CVE; статусы KEV и оценки EPSS заданы для обучения, это не сведения CISA или FIRST."
+  },
+  "records": [
+    {"cve_id": "CVE-2077-0101", "kev_status": "true", "kev_date_added": "2026-11-17", "epss_probability": 0.92, "epss_date": "2026-11-18", "reference_url": null},
+    {"cve_id": "CVE-2077-0102", "kev_status": "false", "kev_date_added": null, "epss_probability": 0.004, "epss_date": "2026-11-18", "reference_url": null},
+    {"cve_id": "CVE-2077-0103", "kev_status": "true", "kev_date_added": "2026-11-14", "epss_probability": 0.35, "epss_date": "2026-11-18", "reference_url": null},
+    {"cve_id": "CVE-2077-0104", "kev_status": "false", "kev_date_added": null, "epss_probability": 0.02, "epss_date": "2026-11-18", "reference_url": null},
+    {"cve_id": "CVE-2077-0105", "kev_status": "false", "kev_date_added": null, "epss_probability": 0.15, "epss_date": "2026-11-18", "reference_url": null},
+    {"cve_id": "CVE-2077-0106", "kev_status": "false", "kev_date_added": null, "epss_probability": 0.003, "epss_date": "2026-11-18", "reference_url": null},
+    {"cve_id": "CVE-2077-0107", "kev_status": "unknown", "kev_date_added": null, "epss_probability": null, "epss_date": null, "reference_url": null},
+    {"cve_id": "CVE-2077-0108", "kev_status": "false", "kev_date_added": null, "epss_probability": 0.001, "epss_date": "2026-11-18", "reference_url": null},
+    {"cve_id": "CVE-2077-0109", "kev_status": "false", "kev_date_added": null, "epss_probability": 0.0005, "epss_date": "2026-11-18", "reference_url": null},
+    {"cve_id": "CVE-2077-0111", "kev_status": "false", "kev_date_added": null, "epss_probability": 0.008, "epss_date": "2026-11-18", "reference_url": null}
+  ]
+}

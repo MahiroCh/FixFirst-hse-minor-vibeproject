@@ -1,0 +1,5 @@
+asset_id,cve_id,component,cvss_score,cvss_version,first_seen,finding_id
+e-1,CVE-2077-6001,comp,3.0,3.1,2026-11-01,X
+e-1,CVE-2077-6001,comp,3.0,3.1,2026-11-01,X
+e-1,cve-2077-6001,  comp ,3.0,3.1,2026-11-01,X
+e-2,CVE-2077-6002,comp,3.0,3.1,2026-11-01,Y

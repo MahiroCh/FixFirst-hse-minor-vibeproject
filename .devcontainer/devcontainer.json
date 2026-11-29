@@ -1,0 +1,32 @@
+{
+  "name": "FixFirst (Python 3.12)",
+  "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
+  "customizations": {
+    "codespaces": {
+      "openFiles": [
+        "docs/README.md",
+        "project/src/app.py"
+      ]
+    },
+    "vscode": {
+      "settings": {},
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ]
+    }
+  },
+  "updateContentCommand": "pip3 install --user -e ./project && echo '✅ whatfix installed with dependencies'",
+  "postAttachCommand": {
+    "server": "streamlit run project/src/app.py --server.enableCORS false --server.enableXsrfProtection false"
+  },
+  "portsAttributes": {
+    "8501": {
+      "label": "Application",
+      "onAutoForward": "openPreview"
+    }
+  },
+  "forwardPorts": [
+    8501
+  ]
+}

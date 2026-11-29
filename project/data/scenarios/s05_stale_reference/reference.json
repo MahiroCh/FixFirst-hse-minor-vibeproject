@@ -1,0 +1,38 @@
+{
+  "metadata": {
+    "schema_version": "1",
+    "dataset_kind": "synthetic",
+    "retrieved_at": "2026-11-02T00:00:00Z",
+    "as_of_date": "2026-11-01",
+    "source_urls": [],
+    "kev_catalog_complete": true,
+    "status_provenance": "synthetic_assigned",
+    "note": "Синтетический учебный справочник: CVE-2077-* вымышлены, статусы KEV/EPSS заданы вручную. Запись CVE-2077-5004 намеренно датирована позже снимка: проверка запрета «подглядывания»."
+  },
+  "records": [
+    {
+      "cve_id": "CVE-2077-5001",
+      "kev_status": "true",
+      "kev_date_added": "2026-10-20",
+      "epss_probability": 0.001,
+      "epss_date": "2026-11-01",
+      "reference_url": null
+    },
+    {
+      "cve_id": "CVE-2077-5002",
+      "kev_status": "false",
+      "kev_date_added": null,
+      "epss_probability": 0.001,
+      "epss_date": "2026-11-01",
+      "reference_url": null
+    },
+    {
+      "cve_id": "CVE-2077-5004",
+      "kev_status": "true",
+      "kev_date_added": "2026-11-10",
+      "epss_probability": 0.001,
+      "epss_date": "2026-11-01",
+      "reference_url": null
+    }
+  ]
+}

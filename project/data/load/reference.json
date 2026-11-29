@@ -1,0 +1,2222 @@
+{
+ "metadata": {
+  "schema_version": "1",
+  "dataset_kind": "synthetic",
+  "retrieved_at": "2026-11-18T06:00:00Z",
+  "as_of_date": "2026-11-18",
+  "source_urls": [],
+  "kev_catalog_complete": true,
+  "status_provenance": "synthetic_assigned",
+  "note": "Нагрузочный синтетический набор, seed=2026"
+ },
+ "records": [
+  {
+   "cve_id": "CVE-2077-10000",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10001",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10002",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10003",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10004",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10005",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10006",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10007",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10008",
+   "kev_status": "true",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10009",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10010",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10011",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10013",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10014",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10015",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10016",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10017",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10018",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10019",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10020",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10021",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10022",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10023",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10024",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10025",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10026",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10027",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10028",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10029",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10030",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10031",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10033",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10034",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10035",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10036",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10037",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10038",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10039",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10041",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10042",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10043",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10044",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10046",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10047",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10048",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10049",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10050",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10051",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10052",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10053",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10054",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10055",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10056",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10057",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10058",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10059",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10060",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10061",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10063",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10064",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10066",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10068",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10069",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10070",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10071",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10072",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10073",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10076",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10077",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10078",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10079",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10080",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10082",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10084",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10085",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10086",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10088",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10089",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10091",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10092",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10093",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10096",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10097",
+   "kev_status": "true",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10098",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10099",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10100",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10102",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10103",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10104",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10105",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10106",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10109",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10111",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10112",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10113",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10115",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10116",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10117",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10118",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10119",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10120",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10122",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10123",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10124",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10125",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10126",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10127",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10128",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10129",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10130",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10131",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10132",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10133",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10134",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10135",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10136",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10137",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10140",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10141",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10142",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10143",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10144",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10145",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10147",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10149",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10150",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10152",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10153",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10154",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10155",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10156",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10157",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10158",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10159",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10160",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10161",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10162",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10163",
+   "kev_status": "true",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10164",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10165",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10166",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10167",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10168",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10169",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10171",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10172",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10173",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10174",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10175",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10176",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10177",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10179",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10181",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10182",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10184",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10185",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10186",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10187",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10188",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10189",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10190",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10192",
+   "kev_status": "true",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10193",
+   "kev_status": "true",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10194",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10195",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10197",
+   "kev_status": "true",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10198",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10200",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10201",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10202",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10204",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10205",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10206",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10207",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10208",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10209",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10210",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10212",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10214",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10216",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10218",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10219",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10220",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10221",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10223",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10225",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10226",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10227",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10228",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10230",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10231",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10232",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10233",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10234",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10235",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10236",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10237",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10238",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10239",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10240",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10241",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10242",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10244",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10245",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10246",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10247",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10249",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10250",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10251",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10252",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10253",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10254",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10255",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10256",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10257",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10260",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10261",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10262",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10263",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10264",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10265",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10266",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10267",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10268",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10269",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10270",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10271",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10272",
+   "kev_status": "unknown",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10273",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10274",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10276",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10277",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10279",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10280",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10281",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10283",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10284",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10285",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10288",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10289",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10291",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10292",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10293",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10294",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10295",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10296",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10297",
+   "kev_status": "true",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10298",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10299",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10300",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10301",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.0003,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10302",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10303",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10304",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10305",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10307",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": null,
+   "epss_date": null,
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10308",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10310",
+   "kev_status": "true",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10311",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10312",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10313",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10314",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10315",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10316",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10317",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10318",
+   "kev_status": "true",
+   "kev_date_added": null,
+   "epss_probability": 0.002,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10319",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10322",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.9,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10323",
+   "kev_status": "true",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10324",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.04,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10325",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10327",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10328",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.1,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10329",
+   "kev_status": "true",
+   "kev_date_added": null,
+   "epss_probability": 0.3,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10330",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.01,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  },
+  {
+   "cve_id": "CVE-2077-10331",
+   "kev_status": "false",
+   "kev_date_added": null,
+   "epss_probability": 0.009,
+   "epss_date": "2026-11-18",
+   "reference_url": null
+  }
+ ]
+}

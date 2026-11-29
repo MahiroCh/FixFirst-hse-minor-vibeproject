@@ -1,0 +1,201 @@
+asset_id,asset_name,criticality,internet_exposed,owner
+load-0000,Система 0,critical,false,Админ 1
+load-0001,Система 1,high,unknown,
+load-0002,Система 2,unknown,unknown,Админ 2
+load-0003,Система 3,critical,true,Админ 1
+load-0004,Система 4,normal,true,
+load-0005,Система 5,critical,unknown,Подрядчик
+load-0006,Система 6,high,unknown,Подрядчик
+load-0007,Система 7,normal,false,
+load-0008,Система 8,unknown,true,Подрядчик
+load-0009,Система 9,critical,false,Подрядчик
+load-0010,Система 10,normal,false,Подрядчик
+load-0011,Система 11,critical,false,Подрядчик
+load-0012,Система 12,normal,unknown,Админ 1
+load-0013,Система 13,normal,unknown,Админ 1
+load-0014,Система 14,normal,unknown,
+load-0015,Система 15,unknown,false,
+load-0016,Система 16,unknown,unknown,Админ 1
+load-0017,Система 17,unknown,false,Админ 2
+load-0018,Система 18,critical,true,
+load-0019,Система 19,normal,false,
+load-0020,Система 20,high,true,
+load-0021,Система 21,normal,false,
+load-0022,Система 22,normal,unknown,
+load-0023,Система 23,normal,false,Подрядчик
+load-0024,Система 24,normal,true,Админ 1
+load-0025,Система 25,high,unknown,
+load-0026,Система 26,normal,false,Подрядчик
+load-0027,Система 27,normal,unknown,
+load-0028,Система 28,normal,true,Подрядчик
+load-0029,Система 29,normal,unknown,Админ 1
+load-0030,Система 30,normal,false,
+load-0031,Система 31,high,unknown,
+load-0032,Система 32,critical,false,
+load-0033,Система 33,normal,true,Админ 2
+load-0034,Система 34,normal,false,
+load-0035,Система 35,critical,true,Админ 1
+load-0036,Система 36,normal,true,Админ 2
+load-0037,Система 37,high,true,Админ 1
+load-0038,Система 38,unknown,false,Подрядчик
+load-0039,Система 39,high,true,Подрядчик
+load-0040,Система 40,unknown,unknown,Админ 2
+load-0041,Система 41,unknown,false,
+load-0042,Система 42,unknown,false,Подрядчик
+load-0043,Система 43,critical,unknown,Админ 2
+load-0044,Система 44,high,false,
+load-0045,Система 45,normal,false,Админ 2
+load-0046,Система 46,normal,true,Админ 1
+load-0047,Система 47,normal,true,Админ 1
+load-0048,Система 48,normal,false,Админ 1
+load-0049,Система 49,critical,unknown,Подрядчик
+load-0050,Система 50,normal,unknown,Подрядчик
+load-0051,Система 51,critical,unknown,
+load-0052,Система 52,unknown,false,Админ 2
+load-0053,Система 53,unknown,false,
+load-0054,Система 54,unknown,false,
+load-0055,Система 55,unknown,false,Админ 1
+load-0056,Система 56,unknown,unknown,Админ 1
+load-0057,Система 57,high,false,Админ 1
+load-0058,Система 58,unknown,true,
+load-0059,Система 59,high,unknown,Админ 1
+load-0060,Система 60,high,false,Админ 2
+load-0061,Система 61,high,false,
+load-0062,Система 62,normal,unknown,
+load-0063,Система 63,critical,unknown,Подрядчик
+load-0064,Система 64,high,false,Админ 2
+load-0065,Система 65,normal,unknown,
+load-0066,Система 66,normal,false,
+load-0067,Система 67,high,false,
+load-0068,Система 68,normal,true,Подрядчик
+load-0069,Система 69,critical,false,Админ 2
+load-0070,Система 70,critical,true,
+load-0071,Система 71,normal,unknown,Админ 2
+load-0072,Система 72,critical,false,Админ 2
+load-0073,Система 73,normal,false,Админ 1
+load-0074,Система 74,unknown,false,Админ 2
+load-0075,Система 75,unknown,false,Подрядчик
+load-0076,Система 76,unknown,false,Админ 1
+load-0077,Система 77,normal,true,
+load-0078,Система 78,high,true,Админ 1
+load-0079,Система 79,normal,false,Админ 1
+load-0080,Система 80,unknown,false,Подрядчик
+load-0081,Система 81,unknown,true,Подрядчик
+load-0082,Система 82,normal,false,Подрядчик
+load-0083,Система 83,normal,true,Админ 1
+load-0084,Система 84,normal,false,
+load-0085,Система 85,critical,true,Админ 1
+load-0086,Система 86,high,true,Подрядчик
+load-0087,Система 87,critical,true,Подрядчик
+load-0088,Система 88,normal,unknown,Админ 1
+load-0089,Система 89,normal,false,Админ 2
+load-0090,Система 90,unknown,unknown,
+load-0091,Система 91,critical,false,Подрядчик
+load-0092,Система 92,normal,false,Подрядчик
+load-0093,Система 93,critical,unknown,Админ 1
+load-0094,Система 94,normal,false,Подрядчик
+load-0095,Система 95,critical,false,
+load-0096,Система 96,normal,true,Подрядчик
+load-0097,Система 97,high,true,Админ 1
+load-0098,Система 98,high,true,Админ 1
+load-0099,Система 99,critical,false,Подрядчик
+load-0100,Система 100,unknown,false,Админ 1
+load-0101,Система 101,normal,false,Подрядчик
+load-0102,Система 102,normal,unknown,
+load-0103,Система 103,high,unknown,Админ 2
+load-0104,Система 104,high,false,Админ 1
+load-0105,Система 105,unknown,unknown,Подрядчик
+load-0106,Система 106,high,false,Админ 1
+load-0107,Система 107,critical,false,
+load-0108,Система 108,normal,false,Подрядчик
+load-0109,Система 109,high,true,Админ 2
+load-0110,Система 110,unknown,true,Подрядчик
+load-0111,Система 111,normal,false,Админ 1
+load-0112,Система 112,critical,false,
+load-0113,Система 113,critical,false,Админ 2
+load-0114,Система 114,normal,false,Админ 2
+load-0115,Система 115,unknown,false,Подрядчик
+load-0116,Система 116,high,false,Подрядчик
+load-0117,Система 117,normal,unknown,
+load-0118,Система 118,unknown,false,Админ 2
+load-0119,Система 119,high,unknown,Админ 2
+load-0120,Система 120,normal,true,Подрядчик
+load-0121,Система 121,unknown,unknown,Админ 1
+load-0122,Система 122,high,true,Подрядчик
+load-0123,Система 123,normal,false,Админ 2
+load-0124,Система 124,critical,true,Админ 2
+load-0125,Система 125,unknown,false,Админ 1
+load-0126,Система 126,normal,unknown,Админ 2
+load-0127,Система 127,unknown,true,Админ 1
+load-0128,Система 128,high,unknown,Подрядчик
+load-0129,Система 129,unknown,false,Подрядчик
+load-0130,Система 130,critical,false,Админ 2
+load-0131,Система 131,normal,false,Подрядчик
+load-0132,Система 132,normal,false,
+load-0133,Система 133,high,true,
+load-0134,Система 134,normal,false,Админ 2
+load-0135,Система 135,unknown,true,Админ 2
+load-0136,Система 136,normal,false,Админ 2
+load-0137,Система 137,critical,true,Админ 1
+load-0138,Система 138,normal,true,Подрядчик
+load-0139,Система 139,normal,false,Админ 2
+load-0140,Система 140,unknown,false,Админ 2
+load-0141,Система 141,critical,false,
+load-0142,Система 142,critical,true,
+load-0143,Система 143,normal,false,Админ 1
+load-0144,Система 144,normal,unknown,
+load-0145,Система 145,critical,false,Подрядчик
+load-0146,Система 146,normal,false,Админ 1
+load-0147,Система 147,critical,true,
+load-0148,Система 148,normal,false,Админ 2
+load-0149,Система 149,high,false,
+load-0150,Система 150,unknown,false,Подрядчик
+load-0151,Система 151,normal,unknown,Подрядчик
+load-0152,Система 152,high,false,
+load-0153,Система 153,high,false,Подрядчик
+load-0154,Система 154,normal,unknown,Админ 2
+load-0155,Система 155,high,unknown,Админ 2
+load-0156,Система 156,normal,false,Подрядчик
+load-0157,Система 157,critical,false,Подрядчик
+load-0158,Система 158,normal,false,Админ 2
+load-0159,Система 159,unknown,false,Админ 2
+load-0160,Система 160,normal,false,Админ 1
+load-0161,Система 161,normal,false,
+load-0162,Система 162,normal,unknown,Админ 1
+load-0163,Система 163,unknown,false,
+load-0164,Система 164,normal,true,
+load-0165,Система 165,unknown,false,
+load-0166,Система 166,normal,false,Админ 1
+load-0167,Система 167,normal,false,Админ 1
+load-0168,Система 168,normal,false,Админ 2
+load-0169,Система 169,normal,unknown,
+load-0170,Система 170,normal,false,Админ 1
+load-0171,Система 171,critical,false,Админ 1
+load-0172,Система 172,normal,false,Админ 1
+load-0173,Система 173,high,unknown,Подрядчик
+load-0174,Система 174,unknown,false,Админ 1
+load-0175,Система 175,unknown,false,Админ 1
+load-0176,Система 176,critical,false,Подрядчик
+load-0177,Система 177,high,unknown,Админ 2
+load-0178,Система 178,unknown,false,Подрядчик
+load-0179,Система 179,critical,unknown,Админ 2
+load-0180,Система 180,critical,true,Подрядчик
+load-0181,Система 181,normal,true,Админ 2
+load-0182,Система 182,unknown,false,
+load-0183,Система 183,normal,false,Подрядчик
+load-0184,Система 184,normal,unknown,Подрядчик
+load-0185,Система 185,normal,false,Подрядчик
+load-0186,Система 186,critical,unknown,Админ 2
+load-0187,Система 187,critical,unknown,Подрядчик
+load-0188,Система 188,normal,unknown,Админ 2
+load-0189,Система 189,normal,false,
+load-0190,Система 190,normal,false,Админ 1
+load-0191,Система 191,normal,true,Подрядчик
+load-0192,Система 192,normal,true,Подрядчик
+load-0193,Система 193,normal,false,Подрядчик
+load-0194,Система 194,normal,false,Админ 1
+load-0195,Система 195,unknown,false,Подрядчик
+load-0196,Система 196,unknown,unknown,Админ 1
+load-0197,Система 197,unknown,false,Админ 1
+load-0198,Система 198,normal,false,Админ 2
+load-0199,Система 199,normal,false,Админ 2

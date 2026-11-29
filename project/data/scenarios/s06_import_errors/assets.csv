@@ -1,0 +1,3 @@
+asset_id,asset_name,criticality,internet_exposed,owner
+e-1,Сервер 1,normal,false,Админ
+e-2,Сервер 2,high,true,Админ

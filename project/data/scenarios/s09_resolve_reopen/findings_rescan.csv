@@ -1,0 +1,2 @@
+asset_id,cve_id,component,cvss_score,cvss_version,first_seen,finding_id
+r-1,CVE-2077-9001,app,7.5,3.1,2026-11-10,

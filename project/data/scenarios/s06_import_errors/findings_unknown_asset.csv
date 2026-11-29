@@ -1,0 +1,3 @@
+asset_id,cve_id,component,cvss_score,cvss_version,first_seen,finding_id
+ghost,CVE-2077-6001,comp,3.0,3.1,2026-11-01,
+e-1,CVE-2077-6002,comp,3.0,3.1,2026-11-01,

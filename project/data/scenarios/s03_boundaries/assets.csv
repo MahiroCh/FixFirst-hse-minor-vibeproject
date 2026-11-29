@@ -1,0 +1,6 @@
+asset_id,asset_name,criticality,internet_exposed,owner
+b-int-normal,Внутренний обычный,normal,false,Админ
+b-ext-normal,Внешний обычный,normal,true,Админ
+b-int-crit,Внутренний критический,critical,false,Админ
+b-unk-crit,Важность неизвестна,unknown,false,Админ
+b-unk-exp,Доступность неизвестна,normal,unknown,Админ

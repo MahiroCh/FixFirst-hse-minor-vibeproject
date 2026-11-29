@@ -1,0 +1,13 @@
+asset_id,cve_id,component,cvss_score,cvss_version,first_seen,finding_id
+vpn-01,CVE-2077-0101,vpn-gateway 9.1,6.5,3.1,2026-11-18,SCAN-001
+web-01,CVE-2077-0102,cms-core 5.4,9.8,3.1,2026-11-10,SCAN-002
+acc-01,CVE-2077-0103,db-server 13.2,7.5,3.1,2026-11-12,SCAN-003
+files-01,CVE-2077-0104,smb-service 4.1,8.1,3.1,2026-11-01,SCAN-004
+wiki-01,CVE-2077-0104,smb-service 4.1,8.1,3.1,2026-11-01,SCAN-005
+mail-01,CVE-2077-0105,mail-transfer 3.2,5.3,3.1,2026-11-15,SCAN-006
+mail-01,CVE-2077-0106,webmail 2.0,6.1,3.1,2026-10-01,SCAN-007
+crm-01,CVE-2077-0107,crm-app 7.0,,,2026-11-16,SCAN-008
+test-01,CVE-2077-0108,image-lib 1.9,4.3,4.0,2026-09-01,SCAN-009
+wiki-01,CVE-2077-0109,wiki-engine 3.3,3.1,3.1,2026-11-05,SCAN-010
+web-01,CVE-2077-0110,tls-library 1.1,7.4,3.1,2026-11-17,SCAN-011
+acc-01,CVE-2077-0111,report-module 2.2,9.1,4.0,2026-11-19,SCAN-012

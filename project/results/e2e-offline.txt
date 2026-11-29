@@ -1,0 +1,10 @@
+# scripts/e2e_offline.sh, 2026-11-29, Linux x86_64, Chromium (Playwright, headless), Streamlit 1.67.0
+# ui_smoke.cjs: импорт учебного набора → очередь → смена состояния → экспорт CSV → журнал
+# ui_xss.cjs: импорт s10_malicious_strings в проект «xss» → очередь и карточка
+{"external_requests":[],"csv_lines":13}
+{"dialogs":[],"injected":{"scripts":0,"imgs":0,"jsLinks":0},"external_requests":[]}
+Попытки исходящей сети серверного процесса: нет (журнал netguard пуст)
+
+# Негативный контроль перехватчика: PYTHONPATH=scripts/netguard python -c 'urllib.request.urlopen("https://pypi.org")'
+заблокировано: URLError <urlopen error netguard: DNS запрещён>
+журнал netguard: ('dns', 'pypi.org')

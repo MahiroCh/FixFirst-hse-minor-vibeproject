@@ -1,0 +1,2 @@
+asset_id,asset_name,criticality,internet_exposed,owner
+d-ext,Внешний сервис,normal,true,Админ

@@ -1,0 +1,4 @@
+asset_id,cve_id,component,cvss_score,cvss_version,first_seen,finding_id
+o-1,CVE-2077-7001,hr-app,6.0,3.1,2026-11-15,
+o-1,CVE-2077-7002,hr-db,9.5,3.1,2026-11-05,
+o-2,CVE-2077-7003,print-svc,6.0,3.1,2026-11-10,

@@ -1,0 +1,3 @@
+asset_id,asset_name,criticality,internet_exposed,owner
+o-1,Сервер отдела кадров,critical,false,Администратор Б
+o-2,Сервер печати,normal,false,

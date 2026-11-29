@@ -1,0 +1,3 @@
+asset_id,asset_name,criticality,internet_exposed,owner
+s-ext,Сайт,critical,true,Веб-администратор
+s-int,Склад,normal,false,Администратор склада

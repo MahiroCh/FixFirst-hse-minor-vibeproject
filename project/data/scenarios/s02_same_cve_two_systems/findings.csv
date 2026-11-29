@@ -1,0 +1,4 @@
+asset_id,cve_id,component,cvss_score,cvss_version,first_seen,finding_id
+s-ext,CVE-2077-2001,lib 1.0,8.8,3.1,2026-11-18,
+s-int,CVE-2077-2001,lib 1.0,8.8,3.1,2026-11-18,
+s-ext,CVE-2077-2001,lib-extra 1.0,8.8,3.1,2026-11-18,

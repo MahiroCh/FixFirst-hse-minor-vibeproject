@@ -1,0 +1,22 @@
+{
+  "metadata": {
+    "schema_version": "1",
+    "dataset_kind": "synthetic",
+    "retrieved_at": "2026-11-18T06:00:00Z",
+    "as_of_date": "2026-11-18",
+    "source_urls": [],
+    "kev_catalog_complete": true,
+    "status_provenance": "synthetic_assigned",
+    "note": "Синтетический учебный справочник: CVE-2077-* вымышлены, статусы KEV/EPSS заданы вручную. "
+  },
+  "records": [
+    {
+      "cve_id": "CVE-2077-2001",
+      "kev_status": "false",
+      "kev_date_added": null,
+      "epss_probability": 0.2,
+      "epss_date": "2026-11-18",
+      "reference_url": null
+    }
+  ]
+}
